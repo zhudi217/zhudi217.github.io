@@ -7,7 +7,7 @@ main:
 #     code: https://github.com/MrGiovanni/ContinualLearning
 #     bibtex: https://bib.yliu.me/MICCAI23.txt
     image: ./assets/img/Shapeshifter.jpg
-    notes: Oral Presentation
+    notes: Best Paper Nominee
 
   - title: Automating Distributed In-network Classification with Runtime Programmability
     authors: <strong>Di Zhu*</strong>, Hyojoon Kim* (*Corresponding authors)
@@ -17,7 +17,7 @@ main:
 #     code: https://github.com/MrGiovanni/ContinualLearning
 #     bibtex: https://bib.yliu.me/MICCAI23.txt
     image: ./assets/img/ACORN.jpg
-    notes: Oral Presentation and Poster
+    # notes: Oral Presentation and Poster
 
   # - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
   #   authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun

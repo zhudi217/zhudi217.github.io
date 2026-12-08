@@ -15,6 +15,8 @@ My research focuses on In-Network Computing (INC), with a focus on developing sy
 - **Software-Defined Networks :** In-Network Computing -->
 
 ## News
+- **[Dec. 2026]** My paper "Shapeshifter: Cross-Model Fast Reconfiguration for In-network ML Classification" appears in **ACM CoNEXT 2026** as one of the **Best Paper nominees**!
+
 - **[Sep. 2026]** I will serve on the SIGCOMM 2026 Artifact Evaluation Committee.
 
 - **[Sep. 2026]** My paper "Shapeshifter: Cross-Model Fast Reconfiguration for In-network ML Classification" has been accepted to **ACM CoNEXT 2026**!
